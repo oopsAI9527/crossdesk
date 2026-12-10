@@ -57,6 +57,20 @@
     </td>
   </tr>
 </tbody>
+<tbody>
+  <tr>
+    <td align="center" valign="middle" width="160">
+      <a href="https://www.openlux.ai/register?channel=c_lkx05r8r">
+        <img src="docs/images/sponsors/openlux.png" width="128" height="128" alt="OpenLux" />
+      </a>
+    </td>
+    <td valign="middle">
+      <p><strong><a href="https://www.openlux.ai/register?channel=c_lkx05r8r">OpenLux</a></strong></p>
+      <p>OpenLux 是面向企业的一站式 AI 平台，汇集全球主流供应商的领先 AI 模型，提供快速、稳定的服务和响应及时的技术支持。Claude、OpenAI 和 Gemini 模型的基础价格最低分别为官方定价的 8.82%、4% 和 8%。</p>
+      <p><strong>video-shotcraft 用户专享</strong>。通过推广链接注册，充值最多可省 7.5%。</p>
+    </td>
+  </tr>
+</tbody>
 </table>
 
 ## 项目简介

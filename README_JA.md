@@ -57,6 +57,20 @@
     </td>
   </tr>
 </tbody>
+<tbody>
+  <tr>
+    <td align="center" valign="middle" width="160">
+      <a href="https://www.openlux.ai/register?channel=c_lkx05r8r">
+        <img src="docs/images/sponsors/openlux.png" width="128" height="128" alt="OpenLux" />
+      </a>
+    </td>
+    <td valign="middle">
+      <p><strong><a href="https://www.openlux.ai/register?channel=c_lkx05r8r">OpenLux</a></strong></p>
+      <p>OpenLux は、世界の主要プロバイダーの先進的な AI モデルをまとめて利用できる、企業向けのオールインワン AI プラットフォームです。高速で安定したサービスと迅速な技術サポートを提供します。Claude、OpenAI、Gemini のモデルの基本料金は、それぞれ公式料金の最低 8.82%、4%、8% です。</p>
+      <p><strong>video-shotcraft ユーザー限定特典</strong>。紹介リンクから登録すると、クレジットのチャージが最大 7.5% 割引になります。</p>
+    </td>
+  </tr>
+</tbody>
 </table>
 
 ## 概要

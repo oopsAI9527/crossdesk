@@ -57,6 +57,20 @@
     </td>
   </tr>
 </tbody>
+<tbody>
+  <tr>
+    <td align="center" valign="middle" width="160">
+      <a href="https://www.openlux.ai/register?channel=c_lkx05r8r">
+        <img src="docs/images/sponsors/openlux.png" width="128" height="128" alt="OpenLux" />
+      </a>
+    </td>
+    <td valign="middle">
+      <p><strong><a href="https://www.openlux.ai/register?channel=c_lkx05r8r">OpenLux</a></strong></p>
+      <p>OpenLux is an all-in-one AI platform for businesses, bringing together leading AI models from major providers worldwide. With fast, reliable service and responsive technical support, OpenLux offers base pricing for Claude, OpenAI, and Gemini models as low as 8.82%, 4%, and 8% of official rates, respectively.</p>
+      <p><strong>Exclusive offer for video-shotcraft users</strong> — Sign up through our referral link and enjoy up to 7.5% off credit top-ups!</p>
+    </td>
+  </tr>
+</tbody>
 </table>
 
 ## Overview
